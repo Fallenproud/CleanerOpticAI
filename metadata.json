@@ -1,0 +1,8 @@
+{
+  "name": "Speedy Cleanup Cam",
+  "description": "Snap photos of messy zones to help visualize what needs cleaning.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
